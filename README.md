@@ -228,5 +228,6 @@ implemented the web-based translation tool. Paola Cúneo and Temis Tacconi contr
 the review of the corpus. Pablo Laciana carried out the parallelization of *La Biblia* and
 *El Principito*.
 
-This work is part of the project *Corpus Lengua y Cultura Qom* at the Universidad de Buenos
-Aires, within Lacuna Fund's NLP 2024 call.
+This work is part of the project *Corpus Lengua y Cultura Qom*, carried out at the Instituto
+de Lingüística and the Instituto de Ciencias de la Computación (ICC, CONICET-UBA) of the
+Universidad de Buenos Aires, within Lacuna Fund's NLP 2024 call.
