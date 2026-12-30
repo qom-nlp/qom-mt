@@ -144,7 +144,7 @@ UI_LANGUAGES = {"es": "Español", "en": "English", "qom": "Qom"}
 DEFAULT_UI = "es"
 
 PAPER_URL = "https://aclanthology.org/2026.americasnlp-6.17/"
-CODE_URL = "https://github.com/alexkblv/qom-mt"
+CODE_URL = "https://github.com/qom-nlp/qom-mt"
 
 CITATION = (
     "Cotik, V., Korablev, A., Cúneo, P. {and_} Laciana, P. (2026). QomL’aqtaqa: A "
